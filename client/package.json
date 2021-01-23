@@ -2,11 +2,11 @@
   "name": "wp5-starter-react",
   "version": "1.0.0",
   "scripts": {
-    "build": "webpack --mode production",
-    "build:dev": "webpack --mode development",
-    "build:start": "cd dist && PORT=8080 npx serve",
-    "start": "webpack-dev-server --open --mode development",
-    "start:live": "webpack-dev-server --open --mode development --liveReload",
+    "build": "node init && webpack --mode production",
+    "build:dev": "node init && webpack --mode development",
+    "build:start": "node init && cd dist && PORT=8080 npx serve",
+    "start": "node init && webpack-dev-server --open --mode development",
+    "start:live": "node init && webpack-dev-server --open --mode development --liveReload",
     "docker:build": "docker build . -t wp5-starter",
     "docker:run": "docker run -p 8080:8080 wp5-starter"
   },
